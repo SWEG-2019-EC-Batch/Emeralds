@@ -65,4 +65,44 @@ int main() {
 
     return 0;
 }
+//modification 2
+#include <iostream>
+using namespace std;
+
+int main() {
+    int routeChoice;
+    double baseFare = 0.0;
+    const double ROUTE_1_FARE = 150.0;
+    const double ROUTE_2_FARE = 250.0;
+    const double ROUTE_3_FARE = 400.0;
+    const double ROUTE_4_FARE = 550.0;
+    const double ROUTE_5_FARE = 700.0;
+
+    cout << "Choose a route (1 to 5): ";
+    cin >> routeChoice;
+    
+    switch (routeChoice) {
+        case 1:
+            baseFare = ROUTE_1_FARE;
+            break;
+        case 2:
+            baseFare = ROUTE_2_FARE;
+            break;
+        case 3:
+            baseFare = ROUTE_3_FARE;
+            break;
+        case 4:
+            baseFare = ROUTE_4_FARE;
+            break;
+        case 5:
+            baseFare = ROUTE_5_FARE;
+            break;
+        default:
+            cout << "Invalid route number.\n";
+            return 1;
+    }
+
+    cout << "Selected route base fare: " << baseFare << "\n";
+    return 0;
+}
 

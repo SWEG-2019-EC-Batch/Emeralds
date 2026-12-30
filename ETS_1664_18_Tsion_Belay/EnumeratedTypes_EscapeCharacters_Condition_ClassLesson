@@ -1,0 +1,38 @@
+  #include <iostream>
+  using namespace std;
+  int main(){
+    
+    enum season {
+        winter,
+        spring,
+        summer,
+        autumn};
+        cout<< "It is autumn season"<<season(2)<<endl;
+    cout <<"size of(int) is:"<< sizeof(int)<<"bytes"<< endl;
+    short num1;
+    cout <<"Enter the value of num1:";
+    cin>>num1;
+    cout<<"value your entered for num1 is:"<<num1<<endl;
+    
+    
+    
+    
+    int age;
+    
+    cout <<"Enter age:";
+    cin >> age;
+    double price = (age < 12 || age >= 60)? 80.0: 100.0;
+    cout << "Ticket  price :" << price << "ETB" << endl;
+
+
+
+    cout << "Line one\nLine two"<< endl;
+    cout<<"Name: \t Abebe\ncourse:\t Programming"<<endl;
+    cout << "she said \"Hello\"" << endl;
+    cout << "It 's a single quote, and \\ is a backslash"<< endl;
+    cout <<"Is it  finished \? " << endl;
+    cout << "Path : C:\\Users\\student\\hello.cpp "<< endl; 
+    
+    return 0;
+
+}

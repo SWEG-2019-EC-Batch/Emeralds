@@ -1,0 +1,65 @@
+#include <iostream>
+using namespace std;
+
+    float baseFare, bagWeight, Rate;
+    float  extraCharge = 0 ,totalFare;
+    const short int WEIGHT_LIMIT=20;
+    
+    float discount;
+    short int age;
+    char  isstud ;
+    
+ int main()
+ {
+    cout <<"Enter the base fare in ETB:  ";
+    cin>>baseFare;
+    cout <<"Enter bag weight in Kg:  ";
+    cin>>bagWeight;
+    cout<<"Enter rate: ";
+    cin>>Rate;
+    cout<<"Enter your age : ";
+    cin>>age;
+    cout <<"Type Y is student if not type N: ";
+    cin>> isstud ;
+
+    if (bagWeight > WEIGHT_LIMIT)
+    {
+        extraCharge=(bagWeight-WEIGHT_LIMIT) *Rate;
+    }
+     if (isstud=='Y'){
+      if (age<=12)
+     discount=0.5;
+     
+    
+    else  if (age<=0)
+      cout <<"invalid"<<endl;
+      
+     else if (age<=12 && isstud=='Y' )
+     discount= 0.65;
+     
+     else if (age>=60 && isstud=='Y')
+     discount = 0.4;
+     
+        else if (age<=12 && isstud=='N' )
+     discount= 0.5;
+     
+     else if (age>=60 && isstud=='N')
+     discount = 0.25;}
+     
+     else 
+     discount= 0;
+     
+     // dicount and total fate calculation
+   discount*= baseFare;
+  
+    totalFare= extraCharge + baseFare - discount;
+    
+    cout <<"Base fare = "<< baseFare<<endl;
+    cout<<"Extra Charge = "<< extraCharge<<endl;
+    cout<<"discount = "<< discount<<endl;
+    cout<<"Total Fare = "<< totalFare<<endl; 
+   
+    cout <<"correct!"<<endl;
+    return 0;
+}
+    
